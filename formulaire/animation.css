@@ -1,0 +1,195 @@
+.container{
+
+    animation: showCard 1s ease forwards;
+
+}
+
+
+@keyframes showCard{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px) scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+
+
+.logo{
+
+    animation: floating 2.5s infinite ease-in-out;
+
+}
+
+
+
+@keyframes floating{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+
+
+h1{
+
+    animation: titleMove 1s ease;
+
+}
+
+
+
+@keyframes titleMove{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+p{
+
+    animation: textShow 1.2s ease;
+
+}
+
+
+
+@keyframes textShow{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+input,
+textarea{
+
+    animation: inputsShow .8s ease forwards;
+
+}
+
+
+
+input:nth-child(1){
+
+    animation-delay:.2s;
+
+}
+
+
+input:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+
+textarea{
+
+    animation-delay:.6s;
+
+}
+
+
+
+@keyframes inputsShow{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+button{
+
+    animation: buttonPulse 2s infinite;
+
+}
+
+
+
+@keyframes buttonPulse{
+
+    0%{
+
+        box-shadow:0 0 0 0 rgba(37,211,102,.5);
+
+    }
+
+
+    70%{
+
+        box-shadow:0 0 0 18px rgba(37,211,102,0);
+
+    }
+
+
+    100%{
+
+        box-shadow:0 0 0 0 rgba(37,211,102,0);
+
+    }
+
+}

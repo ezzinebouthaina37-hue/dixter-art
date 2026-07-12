@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact WhatsApp</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animation.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">💬</div>
+
+    <h1>تواصل معنا</h1>
+
+    <p>راسلنا مباشرة عبر واتساب</p>
+
+
+    <form onsubmit="sendWhatsApp(); return false;">
+
+        <input id="name" type="text" placeholder="الاسم" required>
+
+        <input id="phone" type="tel" placeholder="رقم الهاتف" required>
+
+        <textarea id="message" placeholder="اكتب رسالتك"></textarea>
+
+        <button type="submit">
+            إرسال واتساب
+        </button>
+
+    </form>
+
+
+</div>
+
+
+<script>
+
+function sendWhatsApp(){
+
+let name = document.getElementById("name").value;
+
+let phone = document.getElementById("phone").value;
+
+let message = document.getElementById("message").value;
+
+
+// رقم الواتساب
+let number="213798438950";
+
+
+let text =
+"الاسم: "+name+
+"\nالهاتف: "+phone+
+"\nالرسالة: "+message;
+
+
+let url =
+"https://wa.me/"+number+
+"?text="+encodeURIComponent(text);
+
+
+window.open(url,"_blank");
+
+}
+
+</script>
+
+
+</body>
+</html>
